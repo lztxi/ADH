@@ -18,6 +18,10 @@
 ||nebula-api-cn.heytapmobi.com^
 ||ads.heytapmobi.com^
 ||adsfs-elr.heytapimage.com^
+||static-cpc.heytapimage.com^
+||uc-track-gl.heytapmobi.com^
+||isdk-gameunion-cn.heytapmobi.com^
+
 
 #miui扫描信息
 ||miav-cse.avlyun.com^
@@ -48,15 +52,9 @@
 #||gateway.sogou.com^
 #||om.tracking.miui.com^
 
-
-#小米下载
-#||rp.m.hub.sandai.net^
-#||sr.m.hub.sandai.net^
-#||idx.m.hub.sandai.net^
-#||hub5u.wap.sandai.net^
-#||master.wap.dphub.sandai.net^
-#||hub5pn.wap.sandai.net^
-#||cdn.exp.xiaomi.com^
+#小米广告
+||reward.ad.miui.com^
+||wtradv.market.xiaomi.com^
 
 #搜狗输入法
 ||v2.get.sogou.com^
@@ -118,6 +116,9 @@
 
 #京东
 ||jpushsc.m.jd.com^
+||tracklog.jd.com^
+||union-click.jd.com^
+
 
 #云试听极光
 ||adts.tc.qq.com^
@@ -179,6 +180,10 @@
 
 #阿里巴巴
 ||ad-clicking.alibaba.com^
+||adtrack.qianwen.com^
+||optimus-ads-ykx.amap.com^
+||s.click.taobao.com^
+||s.click.tmall.com^
 
 #南方新媒体
 ||yst.aisee.tv^
@@ -213,6 +218,10 @@
 #百度地图上报
 ||loc.map.baidu.com^
 ||click-bes.baidu.com^
+
+#百度广告
+||mobads-pre-config.cdn.bcebos.com.a.bdydns.com^
+||xc-redirect-opencdn-g.a..bdycdncn^
 
 #广州力天融创信息科技
 ||litrc.com^
@@ -289,15 +298,23 @@
 
 #美团
 ||httpdns.meituan.com^
+||adapi.waimai.meituan.com^
+||adfec.meituan.com^
+||click.meituan.com^
+||mads.meituan.com^
+||mtunion.meituan.com^
+||promote.waimai.meituan.com^
+||promotion.waimai.meituan.com^
 
 #IDM
-#||internetdownloadmanager.com^
+||internetdownloadmanager.com^
 
 #米哈游
 ||ug-data.mihoyo.com^
 
 #腾讯
 ||api.iegadp.qq.com^
+||yybaddsp.3g.qq.com^
 
 ##mumu模拟器
 ||mumu.nie.netease.com^
@@ -398,6 +415,21 @@
 ||httpdns-sc.aliyuncs.com^
 ||httpdns.yunxindns.com^
 
+#58同城广告
+||cpc-service-square.58iclick.com^
+
+#天目广告
+||sdk.tianmu.mobi^
+||dsp-tracker.tianmu.mobi^
+
+#领摩广告
+||ads-bid.leadmoad.com^
+||adsbid.leadmoad.com^
+||adxbid.leadmoad.com^
+#小说推广跳转
+||applink.changdunovel.com^
+||applink.novelquickapp.com^
+||novel8662.ugurl.cn^
 
 #不知道什么
 ||lebo.cn^
@@ -411,4 +443,8 @@
 ||cpc-service-square.iggrowth.cn^
 ||ssp.vivo.com.cn^
 ||business-ad.cdn-go.cn^
-
+||cpc-service-square.yunxish.com^
+||link123.52pokemon66.cc^
+||ocpx-click.szlongyu.com^
+||api-v3.mentamob.com^
+||api-nxs-v4.mentamob.com^
