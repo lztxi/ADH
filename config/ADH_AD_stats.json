@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-10T01:47:58.193333+00:00",
-  "total_block": 234616,
+  "last_update": "2026-12-11T04:49:17.028102+00:00",
+  "total_block": 235028,
   "total_white": 127,
   "degraded": false,
   "failed_sources": [],
@@ -8,17 +8,17 @@
     "self_conflict": 6,
     "shadowed_subdomains": 9,
     "examples": [
-      "ad.jp -> metrics.iij.ad.jp",
       "ad.jp -> a8cv.cpi.ad.jp",
       "ad.jp -> a8cv.secure.sakura.ad.jp",
-      "sax.sina.com.cn -> r.sax.sina.com.cn",
-      "ads.microsoft.com -> smetric.ads.microsoft.com"
+      "ad.jp -> metrics.iij.ad.jp",
+      "ads.microsoft.com -> smetric.ads.microsoft.com",
+      "ad.10010.com -> m1.ad.10010.com"
     ]
   },
   "checksums": {
-    "adguardhome.txt": "76b6dd4ff466dbdaf716dfd90f29771302553b83eff1c25259d75b72923fdf6b",
-    "dnsmasq.conf": "be26d3028352774a0e805dd1a9c32bf34892999a2b41dc83624eff03da9ae250",
-    "clash.yaml": "dbfdd4e841a8fa4e22f7f89b63740b4fc04506faffda0c4f605569daeb8e99b7"
+    "adguardhome.txt": "756f5a35f899315a756ec851c0802a854927e5577f6e17d31615506f5bdd0a98",
+    "dnsmasq.conf": "c42e87e27c2d1db35136cc42d5436f1fd046f15b9d834db949afbe96dad36b82",
+    "clash.yaml": "4b4c2d2a4df362d128546516aa503ef2d6d055e93169f627c6cc91dcd7369e17"
   },
   "sources": {
     "秋风（适配路由器）": {
@@ -28,18 +28,18 @@
       "block_count": 977,
       "white_count": 0,
       "total_lines": 995,
-      "elapsed_sec": 0.11,
-      "last_update": "2026-12-10T01:47:48.293744+00:00"
+      "elapsed_sec": 0.08,
+      "last_update": "2026-12-11T04:48:59.953410+00:00"
     },
-    "EasyPrivacy（隐私保护 / 跟踪器）": {
-      "url": "https://easylist.to/easylist/easyprivacy.txt",
+    "AdGuard 中文": {
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
       "http_status": 200,
-      "bytes": 1528558,
-      "block_count": 43631,
-      "white_count": 4,
-      "total_lines": 57800,
-      "elapsed_sec": 0.16,
-      "last_update": "2026-12-10T01:47:48.459987+00:00"
+      "bytes": 759994,
+      "block_count": 5880,
+      "white_count": 11,
+      "total_lines": 22028,
+      "elapsed_sec": 0.14,
+      "last_update": "2026-12-11T04:49:00.014256+00:00"
     },
     "大萌主（轻量去除色情 / 悬浮广告）": {
       "url": "https://raw.githubusercontent.com/damengzhu/banad/main/jiekouAD.txt",
@@ -48,8 +48,8 @@
       "block_count": 4517,
       "white_count": 4,
       "total_lines": 5943,
-      "elapsed_sec": 0.29,
-      "last_update": "2026-12-10T01:47:48.475286+00:00"
+      "elapsed_sec": 0.16,
+      "last_update": "2026-12-11T04:49:00.034396+00:00"
     },
     "cjx-annoyance（弹窗 / 跳转 / 自我推广）": {
       "url": "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
@@ -59,37 +59,17 @@
       "white_count": 0,
       "total_lines": 1853,
       "elapsed_sec": 0.02,
-      "last_update": "2026-12-10T01:47:48.480061+00:00"
+      "last_update": "2026-12-11T04:49:00.038919+00:00"
     },
-    "AdGuard 中文": {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
+    "EasyPrivacy（隐私保护 / 跟踪器）": {
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
       "http_status": 200,
-      "bytes": 759742,
-      "block_count": 5875,
-      "white_count": 11,
-      "total_lines": 22017,
-      "elapsed_sec": 0.32,
-      "last_update": "2026-12-10T01:47:48.511067+00:00"
-    },
-    "AdGuard DNS Filter（DNS 层拦截广告 / 跟踪器 / 恶意软件）": {
-      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt",
-      "http_status": 200,
-      "bytes": 5161896,
-      "block_count": 201726,
-      "white_count": 11,
-      "total_lines": 204368,
-      "elapsed_sec": 0.77,
-      "last_update": "2026-12-10T01:47:48.971398+00:00"
-    },
-    "I-Don't-Care-About-Cookies": {
-      "url": "https://www.i-dont-care-about-cookies.eu/abp/",
-      "http_status": 200,
-      "bytes": 773610,
-      "block_count": 81,
-      "white_count": 0,
-      "total_lines": 24339,
-      "elapsed_sec": 0.52,
-      "last_update": "2026-12-10T01:47:48.999609+00:00"
+      "bytes": 1529118,
+      "block_count": 43639,
+      "white_count": 4,
+      "total_lines": 57816,
+      "elapsed_sec": 0.53,
+      "last_update": "2026-12-11T04:49:00.510704+00:00"
     },
     "anti-AD（中文区主要规则）": {
       "url": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt",
@@ -98,8 +78,28 @@
       "block_count": 96141,
       "white_count": 108,
       "total_lines": 96346,
-      "elapsed_sec": 1.02,
-      "last_update": "2026-12-10T01:47:49.208745+00:00"
+      "elapsed_sec": 0.71,
+      "last_update": "2026-12-11T04:49:00.584980+00:00"
+    },
+    "I-Don't-Care-About-Cookies": {
+      "url": "https://www.i-dont-care-about-cookies.eu/abp/",
+      "http_status": 200,
+      "bytes": 773610,
+      "block_count": 81,
+      "white_count": 0,
+      "total_lines": 24339,
+      "elapsed_sec": 0.58,
+      "last_update": "2026-12-11T04:49:00.616464+00:00"
+    },
+    "AdGuard DNS Filter（DNS 层拦截广告 / 跟踪器 / 恶意软件）": {
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt",
+      "http_status": 200,
+      "bytes": 5171437,
+      "block_count": 202134,
+      "white_count": 11,
+      "total_lines": 204776,
+      "elapsed_sec": 1.42,
+      "last_update": "2026-12-11T04:49:01.310048+00:00"
     }
   }
 }
